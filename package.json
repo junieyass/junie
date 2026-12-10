@@ -55,7 +55,7 @@
   "license": "MIT",
   "sideEffects": false,
   "dependencies": {
-    "ws": "^8.18.0"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "@types/node": "^24.0.0",
